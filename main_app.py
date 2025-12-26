@@ -75,4 +75,8 @@ def start_lattice():
             break
 
 if __name__ == "__main__":
+<<<<<<< HEAD
     start_lattice()
+=======
+    start_lattice()
+>>>>>>> b7243d47104ba60171f118800b580df86ec0623e
