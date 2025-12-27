@@ -7,7 +7,7 @@ def twosum(arr,target):
         if compliment in dic:
             a.append(dic[compliment])
             a.append(i)
-            return
+            return a
         dic[arr[i]] = i
 arr = [2,7,10,11]
 
@@ -35,6 +35,7 @@ def anagram(s,t):
 #print(anagram('anagram','nagaram'))
 
 #4 check the longest sequence input = [100,9,4,5] ouput[2] 4 and then 5 
+def longest_sequence(s):   
     numset = set(s)
     longest = 0
     for i in numset:
@@ -42,7 +43,8 @@ def anagram(s,t):
             length = 0
             while i+length in numset:
                 length+=1
-        longest = max(longest,length)
+                i+=1
+            longest = max(longest,length)
     return longest
 
 

@@ -8,7 +8,7 @@ class LatticeNode:
         self.desc = description
         
         # TARGETING YOUR SPECIFIC REPO FROM THE SCREENSHOT
-        base_url = "https://github.com/trillionaire-netizen/DSA-journey/blob/main/"
+        base_url = "github.com/trillionaire-netizen/DSA-journey/blob/main/"
         self.repo_link = base_url + file_name
         
         self.next: Optional['LatticeNode'] = None
@@ -19,6 +19,7 @@ class LatticeNode:
 
     def open_in_browser(self):
         print(f"🚀 Opening {self.topic} on GitHub...")
+        print(f'{self.repo_link}')
         webbrowser.open(self.repo_link)
 
     def show(self):
@@ -75,8 +76,4 @@ def start_lattice():
             break
 
 if __name__ == "__main__":
-<<<<<<< HEAD
     start_lattice()
-=======
-    start_lattice()
->>>>>>> b7243d47104ba60171f118800b580df86ec0623e
