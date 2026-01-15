@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>body { background-color: #050505; color: white; font-family: monospace; }</style>
+</head>
+<body class="flex items-center justify-center h-screen">
+
+    <div class="text-center">
+        {% if result.result == "Correct" %}
+            <h1 class="text-6xl font-bold text-green-500 mb-4">CORRECT</h1>
+            <p class="text-xl text-gray-400">+4 Marks Awarded</p>
+        {% else %}
+            <h1 class="text-6xl font-bold text-red-500 mb-4">WRONG</h1>
+            <p class="text-xl text-gray-400">Correct Answer: <span class="text-white">{{ result.correct_answer }}</span></p>
+            <p class="text-red-900 mt-2">-1 Mark</p>
+        {% endif %}
+
+        <br><br>
+        
+        <a href="/AIRmaker/quiz" class="px-8 py-3 bg-gray-800 hover:bg-white hover:text-black rounded transition-all font-bold">
+            NEXT QUESTION ->
+        </a>
+    </div>
+
+</body>
+</html>
